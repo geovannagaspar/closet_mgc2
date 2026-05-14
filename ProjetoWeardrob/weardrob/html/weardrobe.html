@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cher's Closet | Armário</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="./css/weardrobe.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">CHERS_CLOSET_ARMÁRIO</div>
+            <div class="menu">
+                <a href="weardrobe.html">Home</a>
+                <a href="#">Planner</a>
+                <a href="#">Budget</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="wardrobe-hero">
+            <h1>Seu Armário, <span>organizado e neutro.</span></h1>
+            <p>Visualize todos os itens do seu closet de forma clara e elegante.</p>
+        </section>
+
+        <div id="wardrobe-grid" class="grid-container">
+            <p class="loading">Carregando itens do armário...</p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./js/wardrobe.js"></script>
+</body>
+</html>
